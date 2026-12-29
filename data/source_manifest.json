@@ -1,0 +1,38 @@
+[
+  {
+    "path": "data/raw/green_tripdata_2024-01.parquet",
+    "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-01.parquet",
+    "bytes": 1362284,
+    "sha256": "1512a953bed564ac68dcb622827424dfb4f68ad93c2a4572e50ef6ab0b09c1ad"
+  },
+  {
+    "path": "data/raw/green_tripdata_2024-02.parquet",
+    "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-02.parquet",
+    "bytes": 1283805,
+    "sha256": "cb7eb405ee7e795c9fd6b8ad1b291f46f4e0a1cd60a57067b0aaca2420e8bc5d"
+  },
+  {
+    "path": "data/raw/green_tripdata_2024-03.parquet",
+    "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-03.parquet",
+    "bytes": 1372372,
+    "sha256": "43dedd66dd556acfc38da679a174b6adc32e01dd6dccad14bdfdf1521a14abed"
+  },
+  {
+    "path": "data/reference/taxi_zone_lookup.csv",
+    "url": "https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv",
+    "bytes": 12331,
+    "sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed"
+  },
+  {
+    "path": "data/reference/green_taxi_data_dictionary.pdf",
+    "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_green.pdf",
+    "bytes": 148750,
+    "sha256": "25dce860acf20150f3f66a56194808089fe8403d049bf998925d0815f1a77f30"
+  },
+  {
+    "path": "config/airflow-constraints-3.12.txt",
+    "url": "https://raw.githubusercontent.com/apache/airflow/constraints-2.11.0/constraints-3.12.txt",
+    "bytes": 19187,
+    "sha256": "8fd8fe51698491d88902a777f40a20db7f575384350efb78e9650b8e8a3276ef"
+  }
+]

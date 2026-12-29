@@ -1,0 +1,392 @@
+[
+  {
+    "path": ".dockerignore",
+    "bytes": 60,
+    "sha256": "c43d038b8934f29d429d3451398a1b5d21864a372ad11a10cc94b7e5e6c9d6d4"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 89,
+    "sha256": "b6a495b16a842593e35717fa79b535cbc612788753319ac8e01c2508eb5173cb"
+  },
+  {
+    "path": "Dockerfile",
+    "bytes": 211,
+    "sha256": "9eaae11926476b9e64276f9cc2ef58f2c7f2a442516572554fb4cb492a4dd382"
+  },
+  {
+    "path": "README.md",
+    "bytes": 11051,
+    "sha256": "cc464fb255a6ebe2ad93987670cb37060d58f8e6acb8bd4a346d0ea1414f40bb"
+  },
+  {
+    "path": "config/airflow-constraints-3.12.txt",
+    "bytes": 19187,
+    "sha256": "8fd8fe51698491d88902a777f40a20db7f575384350efb78e9650b8e8a3276ef"
+  },
+  {
+    "path": "config/pipeline.json",
+    "bytes": 299,
+    "sha256": "33a2fa40678cabfd3b92b697b8252e884efe9e7cd0a0a159afaf2a9e7487b2d5"
+  },
+  {
+    "path": "dags/__init__.py",
+    "bytes": 20,
+    "sha256": "6d9c19bc746fce769fc9fc070c41a62b86f0d39e4743417e0f77202fef337957"
+  },
+  {
+    "path": "dags/green_taxi_etl.py",
+    "bytes": 2667,
+    "sha256": "c8c77697162df878dd0bb1acaaf3919d5642254ee8ba32fd92292454069dbd93"
+  },
+  {
+    "path": "data/manifests/2024-01.json",
+    "bytes": 1825,
+    "sha256": "dc6c3fd18ded634ad919c5f516d3803a6eeedac70d89a9bee6069762547787de"
+  },
+  {
+    "path": "data/manifests/2024-02.json",
+    "bytes": 1824,
+    "sha256": "f9a69b0f3ba0d049b0cfd1750eec6d8e0093e439442054a458d0fc0199bfd8a1"
+  },
+  {
+    "path": "data/manifests/2024-03.json",
+    "bytes": 1825,
+    "sha256": "7641abacafbc48f0555860d3e1d577fc31a4855bd92d12b9177a5a41af947640"
+  },
+  {
+    "path": "data/marts/daily.csv",
+    "bytes": 3436,
+    "sha256": "85d083afc4ba87665a8c55111e0a1aa8a041942fcd3a18db0969dce936cbf34a"
+  },
+  {
+    "path": "data/marts/hourly.csv",
+    "bytes": 372,
+    "sha256": "658364a5e73aa7c6e17f3f5761e8fdde9dd210105b61348b2a5e7aad94d6ff3d"
+  },
+  {
+    "path": "data/marts/monthly.csv",
+    "bytes": 229,
+    "sha256": "20015afe5a9ab5782d7e82d3d8e6dafb559ab27b561afd91b7ee3cbc8b725034"
+  },
+  {
+    "path": "data/marts/partition_audit.csv",
+    "bytes": 1009,
+    "sha256": "89d0b1f2506622fb48ac35ac32f60be598014b377ca453fd08e4799c2024da03"
+  },
+  {
+    "path": "data/marts/payment.csv",
+    "bytes": 188,
+    "sha256": "17c7c968f6e3c0e6db5d9adb2829116fca9996b7b2c2c3cb797dc681735b18b1"
+  },
+  {
+    "path": "data/marts/pickup_borough.csv",
+    "bytes": 250,
+    "sha256": "91fef96ec05232b6d18eed0d26d11d6ae80844372e5c64aa48aa8b900d18ac28"
+  },
+  {
+    "path": "data/marts/pickup_zone.csv",
+    "bytes": 7887,
+    "sha256": "a9a23e1a20de0994508733e01bb5a7d66872c7a693af60f76e8d186226cd427c"
+  },
+  {
+    "path": "data/marts/publication_manifest.json",
+    "bytes": 1103,
+    "sha256": "65b6643692729a5babf7f3ee032af1952bd0e9c6005fce0c1e40ac875c9092e8"
+  },
+  {
+    "path": "data/marts/routes.csv",
+    "bytes": 1556,
+    "sha256": "b2f03083b6a1d6abeb14b5d1efb1271c6ac73beeec51966f7021cab3bb7a6b8c"
+  },
+  {
+    "path": "data/marts/warehouse_reconciliation.json",
+    "bytes": 906,
+    "sha256": "8c7d94bbd96b712887856dc1f05bfd23f140cf346a26a1d174f64b342804b058"
+  },
+  {
+    "path": "data/quarantine/green_rejected_2024-01.parquet",
+    "bytes": 70082,
+    "sha256": "9be61daab7ef28119a49f13b201359bffb5053480e6b3bf2171d96599a292b25"
+  },
+  {
+    "path": "data/quarantine/green_rejected_2024-02.parquet",
+    "bytes": 69621,
+    "sha256": "f346cc97007cfc3b4d2982f6105c12306f47a170e7603d017ced7f3080641c5e"
+  },
+  {
+    "path": "data/quarantine/green_rejected_2024-03.parquet",
+    "bytes": 72348,
+    "sha256": "a23fbd12bc93c39b89f5e085ae6cef74270b7a8d2d3808fb4c3710a0d1a1ac55"
+  },
+  {
+    "path": "data/raw/green_tripdata_2024-01.parquet",
+    "bytes": 1362284,
+    "sha256": "1512a953bed564ac68dcb622827424dfb4f68ad93c2a4572e50ef6ab0b09c1ad"
+  },
+  {
+    "path": "data/raw/green_tripdata_2024-02.parquet",
+    "bytes": 1283805,
+    "sha256": "cb7eb405ee7e795c9fd6b8ad1b291f46f4e0a1cd60a57067b0aaca2420e8bc5d"
+  },
+  {
+    "path": "data/raw/green_tripdata_2024-03.parquet",
+    "bytes": 1372372,
+    "sha256": "43dedd66dd556acfc38da679a174b6adc32e01dd6dccad14bdfdf1521a14abed"
+  },
+  {
+    "path": "data/reference/green_taxi_data_dictionary.pdf",
+    "bytes": 148750,
+    "sha256": "25dce860acf20150f3f66a56194808089fe8403d049bf998925d0815f1a77f30"
+  },
+  {
+    "path": "data/reference/taxi_zone_lookup.csv",
+    "bytes": 12331,
+    "sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed"
+  },
+  {
+    "path": "data/source_manifest.json",
+    "bytes": 1555,
+    "sha256": "61871cb25039dafab2407feb05c9003e5d84981f9b3d453ab731c477cee9ff32"
+  },
+  {
+    "path": "data/staging/green_clean_2024-01.parquet",
+    "bytes": 2962715,
+    "sha256": "da3dff1d9f30fef3873a4c7bd89b7b38dddb59e1bc95de1c28448c000eec5e57"
+  },
+  {
+    "path": "data/staging/green_clean_2024-02.parquet",
+    "bytes": 2809505,
+    "sha256": "d4b9940eeed024f946aa567cfa9c876cfed6b03cc577aae3b76f918a7b470b14"
+  },
+  {
+    "path": "data/staging/green_clean_2024-03.parquet",
+    "bytes": 3004867,
+    "sha256": "b628f62dac613dff8e9589702b3b23bbea7541100e0b9da1a3f99193b4f47b8e"
+  },
+  {
+    "path": "data/warehouse/taxi_analytics.duckdb",
+    "bytes": 66596864,
+    "sha256": "0fef6118871372836d044a6d9a3cd4dfc0d4b4b22c411de3be6cef1570103032"
+  },
+  {
+    "path": "docker-compose.yml",
+    "bytes": 461,
+    "sha256": "1d50863f6085e999b191634c8e69c4ced9a6bcf359d5e530ec28f2a0d9377ad2"
+  },
+  {
+    "path": "docs/DATA_DICTIONARY.md",
+    "bytes": 3788,
+    "sha256": "28250b9d5b47543d11d09f5fa45ebc45f81c0128275502a409d9e4647356f1c7"
+  },
+  {
+    "path": "docs/OPERATIONS_RUNBOOK.md",
+    "bytes": 3954,
+    "sha256": "ec832febc3841a4b32feaa6d4d7a1bd2195dfefce45740babba4191c5bf16f90"
+  },
+  {
+    "path": "notebooks/Automated_Data_Pipeline.ipynb",
+    "bytes": 966610,
+    "sha256": "ce86d651186aca37bbcc41cf2d860eee5474050c31d5c706277cd8f91419f187"
+  },
+  {
+    "path": "reports/Automated_Data_Pipeline.html",
+    "bytes": 1239737,
+    "sha256": "880bc4d9390b66247c4ccaed6c2dce22b6a0a3cc7b75b9c9c6b9472df1184bb8"
+  },
+  {
+    "path": "reports/airflow_dag_runs.csv",
+    "bytes": 522,
+    "sha256": "6f773210bc34803ffb68f8775c62008d96ff2c1bf323dd426ef9e5f5a3909cae"
+  },
+  {
+    "path": "reports/airflow_execution_log.txt",
+    "bytes": 70325,
+    "sha256": "35c844f9d9cb9858ffc3433547c1f1c4632317c87b667da30ca54c5235059005"
+  },
+  {
+    "path": "reports/airflow_task_runs.csv",
+    "bytes": 3201,
+    "sha256": "6a416487256f9673d1f4d844790851907d829cfe2d3248d2c71b07d98c7856ce"
+  },
+  {
+    "path": "reports/cli_trial_log.txt",
+    "bytes": 1721,
+    "sha256": "d17108fa900f31e3609062e10db78828799c87c23915a256fc5c96fa68ee3776"
+  },
+  {
+    "path": "reports/data_quality_checks.csv",
+    "bytes": 1165,
+    "sha256": "27ecbebb35e15eac746d1f3a76c41dbe70577d6f24cc16571a4a74c7ba6e6aba"
+  },
+  {
+    "path": "reports/etl_stage_timings.csv",
+    "bytes": 3080,
+    "sha256": "77a876038ce5a7fc5fadd8d585387b80c21cfd8cbf031350249fefe99476ad32"
+  },
+  {
+    "path": "reports/figures/01_pipeline_architecture.png",
+    "bytes": 37138,
+    "sha256": "dd3496323f8b3819aa3832504ca4363b953b8074be6e138ce5f0596db0b96b73"
+  },
+  {
+    "path": "reports/figures/02_partition_reconciliation.png",
+    "bytes": 36424,
+    "sha256": "288ef2f4351d23f2dc3c66e79df17e0b1f7822c555c3940b21c3970020c4ee2a"
+  },
+  {
+    "path": "reports/figures/03_quarantine_reasons.png",
+    "bytes": 33705,
+    "sha256": "e5c89b455946c8c627f4e87114f5afc1fffa3d646be981be00d6ee7a47d0fa64"
+  },
+  {
+    "path": "reports/figures/04_daily_pickups.png",
+    "bytes": 110411,
+    "sha256": "be1fac1c6e1264a926cca3d1081c0dd1b49dd7a3d2db90b51145f55cdbf67c21"
+  },
+  {
+    "path": "reports/figures/05_hourly_pickups.png",
+    "bytes": 27104,
+    "sha256": "6605921539c52a05a8560bb71f25321343f4491bdfa3bee9da6ea5206288b022"
+  },
+  {
+    "path": "reports/figures/06_pickup_boroughs.png",
+    "bytes": 29092,
+    "sha256": "a1169274df801c18a82b6fb1ac88cb08b0156e7f47e4ad3cbb75e57d4c1e0cad"
+  },
+  {
+    "path": "reports/figures/07_payment_mix.png",
+    "bytes": 28192,
+    "sha256": "2f0a9bf76d759bee6fb7f67e453d55882b17d4b76394763145b83fc752128a14"
+  },
+  {
+    "path": "reports/figures/08_recorded_total.png",
+    "bytes": 25695,
+    "sha256": "53ea1c20ba4a259647dd9283864892451554c1b9bc546f65aa0cc536f5d54e40"
+  },
+  {
+    "path": "reports/figures/09_stage_elapsed.png",
+    "bytes": 29612,
+    "sha256": "d03dfcfe99f9e83d82f3a01883aa404312eca1b8ad3b9dd6097aefd1dce162f7"
+  },
+  {
+    "path": "reports/figures/10_automated_data_pipeline_overview.png",
+    "bytes": 315665,
+    "sha256": "7f44575e68a8aef0668b052c75830e1b1fe8d3adb986fbf84d05a5c243c4c801"
+  },
+  {
+    "path": "reports/idempotency_test.json",
+    "bytes": 382,
+    "sha256": "1c682fc0f94a6d07abe490266efec6caa03b20813071df137e785aa86f35a635"
+  },
+  {
+    "path": "reports/logs/pipeline_events.jsonl",
+    "bytes": 22362,
+    "sha256": "9854df85c021b083d995548b8a3ddbd459efb7d3226dcaeae09f26f179a17e17"
+  },
+  {
+    "path": "reports/notebook_execution_log.txt",
+    "bytes": 159,
+    "sha256": "2ea8493cb6a037781c6273d887809eb5e9a7d53c81a7f022b58a653349223b49"
+  },
+  {
+    "path": "reports/pipeline_results.csv",
+    "bytes": 360,
+    "sha256": "36bb3a39b31843768e13883dca1ccf36f5672a0b2d3d50268923392e7f99ef2b"
+  },
+  {
+    "path": "reports/quarantine_reasons.csv",
+    "bytes": 409,
+    "sha256": "bb228f81cc4de2fb11cac5350a44d8efa121129d66e247236d3905f0cead08ef"
+  },
+  {
+    "path": "reports/report_generation_log.txt",
+    "bytes": 260,
+    "sha256": "f34c4908d642aaf9ae9d8fdc15a1f40c939b6921707daaaf18a0ad6d88023a78"
+  },
+  {
+    "path": "reports/summary.json",
+    "bytes": 279,
+    "sha256": "1136956f59a5c174f29611dae08c6f07813eed766f0fff3b49c8c3c299927247"
+  },
+  {
+    "path": "reports/test_results.txt",
+    "bytes": 4450,
+    "sha256": "e7d8acbbe57d29fe6f28387f32d2596fc7a80b470980c2f661862e3da17f7bda"
+  },
+  {
+    "path": "reports/warehouse_load_history.csv",
+    "bytes": 816,
+    "sha256": "909120e81b27ae478647bac8b3836a9561fd299635d99a170c98212299ba5a18"
+  },
+  {
+    "path": "reports/warehouse_tables.csv",
+    "bytes": 131,
+    "sha256": "ad1a47e19eb8fb24beddb693f175d1eac66603992bfb0342b8b0150f441509c5"
+  },
+  {
+    "path": "requirements-airflow.txt",
+    "bytes": 190,
+    "sha256": "d510968a43cec0e0c4180bc2af3d073f50c9ba0d1451dae6164d9183a650ebb7"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 199,
+    "sha256": "7ff2dc23052a4da518da509661b742ff89ef3e97e5a8f50fe62e3671592834fc"
+  },
+  {
+    "path": "scripts/run_airflow_demo.py",
+    "bytes": 2740,
+    "sha256": "997ad16be44b4bf6b15734d5184da19abb6642152b6a39d4893b384dd9ec3681"
+  },
+  {
+    "path": "sql/analysis_queries.sql",
+    "bytes": 1488,
+    "sha256": "a96fc38dd1c594bad47dee4e89f8a1787aa2ce1c0f9704547951390115ec827a"
+  },
+  {
+    "path": "sql/marts.sql",
+    "bytes": 1864,
+    "sha256": "edf908e975664f150d25ed73b5b01547beeced0e46b4bb5102083de8983e0062"
+  },
+  {
+    "path": "sql/transform.sql",
+    "bytes": 2829,
+    "sha256": "5d0c4b92e239cf318d46e65c66040f88324865c8a8d68629e63d88a78387aa99"
+  },
+  {
+    "path": "sql/warehouse.sql",
+    "bytes": 1877,
+    "sha256": "6c27bf3845ff8efd5fe24fd586977d900b7024a93d99c4c150331ab607281ebe"
+  },
+  {
+    "path": "src/__init__.py",
+    "bytes": 39,
+    "sha256": "819cb53a475a63052cbd20d682e0016f78c41743985861705aaedf2314203cbd"
+  },
+  {
+    "path": "src/build_notebook.py",
+    "bytes": 11003,
+    "sha256": "725cb592d51b0219bde72a00de66f818054e45d0e5f83a857cd6fbc376b5ca1c"
+  },
+  {
+    "path": "src/etl.py",
+    "bytes": 17809,
+    "sha256": "65de9b5f0f46f1ad134f8899f3e4e75d0d7f008e4b6c4c01dfc5ee151da7b545"
+  },
+  {
+    "path": "src/report.py",
+    "bytes": 8597,
+    "sha256": "bd76a190f786548fc5b6704b1810bf3759c66e07a41f9b928870588728f04434"
+  },
+  {
+    "path": "src/settings.py",
+    "bytes": 2399,
+    "sha256": "efee31ea284181a030845a0810ddadeca260f1240e23aef16131241e18b9b252"
+  },
+  {
+    "path": "tests/test_pipeline.py",
+    "bytes": 6848,
+    "sha256": "8135da5801d3ebb435d44b27419d20330dbf12af3d0f09346dad7d1757eaf5bf"
+  }
+]

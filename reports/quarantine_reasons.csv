@@ -1,0 +1,13 @@
+month,reason,rows
+2024-01,invalid_distance,2854
+2024-01,invalid_duration,76
+2024-01,invalid_fare_or_total,107
+2024-01,pickup_outside_source_month,2
+2024-02,invalid_distance,2829
+2024-02,invalid_duration,48
+2024-02,invalid_fare_or_total,106
+2024-02,pickup_outside_source_month,6
+2024-03,invalid_distance,3005
+2024-03,invalid_duration,34
+2024-03,invalid_fare_or_total,126
+2024-03,pickup_outside_source_month,10

@@ -1,0 +1,24 @@
+{"stage": "extract", "month": "2024-01", "run_id": "cli-de3d52e4ac29", "started_utc": "2026-12-22T12:37:55.982196+00:00", "status": "success", "finished_utc": "2026-12-22T12:37:58.530508+00:00", "elapsed_seconds": 2.548}
+{"stage": "transform", "month": "2024-01", "run_id": "cli-de3d52e4ac29", "started_utc": "2026-12-22T12:37:58.532221+00:00", "status": "success", "finished_utc": "2026-12-22T12:38:01.415635+00:00", "elapsed_seconds": 2.883}
+{"stage": "validate", "month": "2024-01", "run_id": "cli-de3d52e4ac29", "started_utc": "2026-12-22T12:38:01.416422+00:00", "status": "success", "finished_utc": "2026-12-22T12:38:01.967031+00:00", "elapsed_seconds": 0.551}
+{"stage": "load", "month": "2024-01", "run_id": "cli-de3d52e4ac29", "started_utc": "2026-12-22T12:38:01.967431+00:00", "status": "success", "finished_utc": "2026-12-22T12:38:04.667665+00:00", "elapsed_seconds": 2.7}
+{"stage": "publish", "month": "2024-01", "run_id": "cli-de3d52e4ac29", "started_utc": "2026-12-22T12:38:04.668383+00:00", "status": "success", "finished_utc": "2026-12-22T12:38:04.934256+00:00", "elapsed_seconds": 0.266}
+{"stage": "reconcile", "month": "2024-01", "run_id": "cli-de3d52e4ac29", "started_utc": "2026-12-22T12:38:04.934781+00:00", "status": "success", "finished_utc": "2026-12-22T12:38:05.087049+00:00", "elapsed_seconds": 0.152}
+{
+  "partitions": [
+    {
+      "source_month": "2024-01",
+      "raw_rows": 56551,
+      "accepted_rows": 53512,
+      "rejected_rows": 3039,
+      "fact_rows": 53512,
+      "total_amount_usd": "1190903.03",
+      "fact_total": "1190903.03",
+      "reconciled": true
+    }
+  ],
+  "fact_trip_rows": 53512,
+  "unique_trip_ids": 53512,
+  "recorded_total_usd": "1190903.03",
+  "reconciled": true
+}

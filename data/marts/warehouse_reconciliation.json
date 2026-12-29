@@ -1,0 +1,38 @@
+{
+  "partitions": [
+    {
+      "source_month": "2024-01",
+      "raw_rows": 56551,
+      "accepted_rows": 53512,
+      "rejected_rows": 3039,
+      "fact_rows": 53512,
+      "total_amount_usd": "1190903.03",
+      "fact_total": "1190903.03",
+      "reconciled": true
+    },
+    {
+      "source_month": "2024-02",
+      "raw_rows": 53577,
+      "accepted_rows": 50588,
+      "rejected_rows": 2989,
+      "fact_rows": 50588,
+      "total_amount_usd": "1139752.09",
+      "fact_total": "1139752.09",
+      "reconciled": true
+    },
+    {
+      "source_month": "2024-03",
+      "raw_rows": 57457,
+      "accepted_rows": 54282,
+      "rejected_rows": 3175,
+      "fact_rows": 54282,
+      "total_amount_usd": "1237768.57",
+      "fact_total": "1237768.57",
+      "reconciled": true
+    }
+  ],
+  "fact_trip_rows": 158382,
+  "unique_trip_ids": 158382,
+  "recorded_total_usd": "3568423.69",
+  "reconciled": true
+}

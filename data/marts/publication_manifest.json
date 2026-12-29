@@ -1,0 +1,41 @@
+{
+  "run_id": "cli-eab0babdd57a",
+  "published_utc": "2026-12-24T06:59:54.143126+00:00",
+  "exports": [
+    {
+      "name": "monthly",
+      "rows": 3,
+      "sha256": "20015afe5a9ab5782d7e82d3d8e6dafb559ab27b561afd91b7ee3cbc8b725034"
+    },
+    {
+      "name": "daily",
+      "rows": 91,
+      "sha256": "85d083afc4ba87665a8c55111e0a1aa8a041942fcd3a18db0969dce936cbf34a"
+    },
+    {
+      "name": "pickup_borough",
+      "rows": 7,
+      "sha256": "91fef96ec05232b6d18eed0d26d11d6ae80844372e5c64aa48aa8b900d18ac28"
+    },
+    {
+      "name": "pickup_zone",
+      "rows": 203,
+      "sha256": "a9a23e1a20de0994508733e01bb5a7d66872c7a693af60f76e8d186226cd427c"
+    },
+    {
+      "name": "payment",
+      "rows": 6,
+      "sha256": "17c7c968f6e3c0e6db5d9adb2829116fca9996b7b2c2c3cb797dc681735b18b1"
+    },
+    {
+      "name": "hourly",
+      "rows": 24,
+      "sha256": "658364a5e73aa7c6e17f3f5761e8fdde9dd210105b61348b2a5e7aad94d6ff3d"
+    },
+    {
+      "name": "routes",
+      "rows": 44,
+      "sha256": "4ea32243752cf75a4d026d2ffbb5744a9e2db4bc6be50566827c273367858c2f"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "dataset": "NYC TLC Green Taxi",
+  "months": ["2024-01", "2024-02", "2024-03"],
+  "max_rejection_rate": 0.25,
+  "max_trip_miles": 200,
+  "max_duration_minutes": 1440,
+  "source_timezone": "America/New_York (naive source timestamps)",
+  "currency": "USD",
+  "schedule_processing_lag_months": 2
+}

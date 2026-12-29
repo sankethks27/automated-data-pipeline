@@ -1,0 +1,17 @@
+# Educational single-container Airflow, not a production deployment.
+services:
+  airflow:
+    build: .
+    command: standalone
+    environment:
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/project/dags
+      AIRFLOW__CORE__LOAD_EXAMPLES: 'False'
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+      PIPELINE_ALLOW_DOWNLOAD: '0'
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - .:/opt/project
+      - airflow_home:/opt/airflow
+volumes:
+  airflow_home:

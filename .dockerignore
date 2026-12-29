@@ -1,0 +1,6 @@
+data/
+reports/
+notebooks/
+.venv/
+airflow_home/
+__pycache__/

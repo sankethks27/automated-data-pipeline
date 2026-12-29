@@ -1,0 +1,7 @@
+table_name,estimated_size
+dim_date,91
+dim_payment,108
+dim_zone,4770
+fact_trip,949522
+ingestion_partitions,18
+pipeline_load_history,18

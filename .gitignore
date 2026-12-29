@@ -1,0 +1,68 @@
+.venv/
+.airflow/
+airflow_home/
+__pycache__/
+*.pyc
+*.wal
+*.tmp
+*.part
+.ipynb_checkpoints/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+.airflowvenv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Apache Airflow runtime files
+airflow_home/
+.airflow/
+airflow.db
+airflow.db-journal
+airflow.db-wal
+airflow.db-shm
+airflow.cfg
+airflow-webserver.pid
+airflow-scheduler.pid
+standalone_admin_password.txt
+
+# Runtime logs
+logs/
+*.log
+*.pid
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+secrets.toml
+*.pem
+*.key
+credentials.json
+
+# Database temporary files
+*.duckdb.wal
+
+# Complete project archive
+Phase_21_Project_23_Automated_Data_Pipeline.zip
+
+# Temporary files
+*.tmp
+
+# Test cache
+.pytest_cache/
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Generated DuckDB warehouse
+/data/warehouse/taxi_analytics.duckdb
+/data/warehouse/taxi_analytics.duckdb.wal

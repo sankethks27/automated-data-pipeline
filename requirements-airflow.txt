@@ -1,0 +1,4 @@
+# Install on Linux/WSL2 only using the shipped config/airflow-constraints-3.12.txt.
+apache-airflow==2.11.0
+pydantic==2.11.4
+# Install DuckDB 1.4.3 separately AFTER constrained installation.

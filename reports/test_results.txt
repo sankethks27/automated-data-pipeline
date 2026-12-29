@@ -1,0 +1,32 @@
+test_corrupt_source (test_pipeline.TestFailureInjection.test_corrupt_source) ... {"stage": "extract", "month": "2024-01", "run_id": "db75cba5-1815-410b-935e-d917a9d2f7b1", "started_utc": "2026-12-22T12:41:59.732705+00:00", "status": "failed", "error_type": "ValueError", "error": "Source hash mismatch: green_tripdata_2024-01.parquet", "finished_utc": "2026-12-22T12:41:59.737108+00:00", "elapsed_seconds": 0.005}
+ok
+test_corrupt_stage_blocks_load (test_pipeline.TestFailureInjection.test_corrupt_stage_blocks_load) ... {"stage": "load", "month": "2024-01", "run_id": "42993057-ff9d-410f-8073-eea4cf834620", "started_utc": "2026-12-22T12:41:59.745833+00:00", "status": "failed", "error_type": "ValueError", "error": "Stage artifact hash mismatch", "finished_utc": "2026-12-22T12:41:59.835471+00:00", "elapsed_seconds": 0.09}
+ok
+test_missing_source (test_pipeline.TestFailureInjection.test_missing_source) ... {"stage": "extract", "month": "2024-01", "run_id": "bb5c738a-249d-4cfb-bae2-f7efb48dd138", "started_utc": "2026-12-22T12:41:59.839088+00:00", "status": "failed", "error_type": "FileNotFoundError", "error": "Missing green_tripdata_2024-01.parquet; enable downloads explicitly for new monthly partitions", "finished_utc": "2026-12-22T12:41:59.839160+00:00", "elapsed_seconds": 0.0}
+ok
+test_quality_gate_blocks_load (test_pipeline.TestFailureInjection.test_quality_gate_blocks_load) ... {"stage": "validate", "month": "2024-01", "run_id": "bf2bef2c-cb61-46a5-9e96-a31d506b654e", "started_utc": "2026-12-22T12:41:59.850591+00:00", "status": "failed", "error_type": "ValueError", "error": "Data quality gate failed: rejection_rate_below_threshold", "finished_utc": "2026-12-22T12:42:00.877957+00:00", "elapsed_seconds": 1.027}
+{"stage": "load", "month": "2024-01", "run_id": "b529e97b-132f-4ccd-81d3-07ab67bc9566", "started_utc": "2026-12-22T12:42:00.879457+00:00", "status": "failed", "error_type": "ValueError", "error": "Unvalidated or changed stage; refusing warehouse load", "finished_utc": "2026-12-22T12:42:00.879903+00:00", "elapsed_seconds": 0.0}
+ok
+test_schema_drift (test_pipeline.TestFailureInjection.test_schema_drift) ... {"stage": "extract", "month": "2024-01", "run_id": "264de671-5375-4bed-aec1-17d02f9460e9", "started_utc": "2026-12-22T12:42:00.912159+00:00", "status": "failed", "error_type": "ValueError", "error": "Source schema drift: missing=['DOLocationID', 'PULocationID', 'RatecodeID', 'VendorID', 'congestion_surcharge', 'ehail_fee', 'extra', 'fare_amount', 'improvement_surcharge', 'lpep_dropoff_datetime', 'lpep_pickup_datetime', 'mta_tax', 'passenger_count', 'payment_type', 'store_and_fwd_flag', 'tip_amount', 'tolls_amount', 'total_amount', 'trip_distance', 'trip_type'], extra=['wrong_column']", "finished_utc": "2026-12-22T12:42:00.941139+00:00", "elapsed_seconds": 0.029}
+ok
+test_unvalidated_blocks_load (test_pipeline.TestFailureInjection.test_unvalidated_blocks_load) ... {"stage": "load", "month": "2024-01", "run_id": "9c4b40f8-1c76-454c-8dd4-eb45531cdcaf", "started_utc": "2026-12-22T12:42:00.946081+00:00", "status": "failed", "error_type": "ValueError", "error": "Unvalidated or changed stage; refusing warehouse load", "finished_utc": "2026-12-22T12:42:00.946178+00:00", "elapsed_seconds": 0.0}
+ok
+test_actual_airflow_runs (test_pipeline.TestPipeline.test_actual_airflow_runs) ... ok
+test_all_quality_gates (test_pipeline.TestPipeline.test_all_quality_gates) ... ok
+test_all_row_reconciliation (test_pipeline.TestPipeline.test_all_row_reconciliation) ... ok
+test_complete_source_counts (test_pipeline.TestPipeline.test_complete_source_counts) ... ok
+test_dimensions (test_pipeline.TestPipeline.test_dimensions) ... ok
+test_invalid_month (test_pipeline.TestPipeline.test_invalid_month) ... ok
+test_marts_match_warehouse (test_pipeline.TestPipeline.test_marts_match_warehouse) ... ok
+test_month_boundaries (test_pipeline.TestPipeline.test_month_boundaries) ... ok
+test_published_files (test_pipeline.TestPipeline.test_published_files) ... ok
+test_reasons_reconcile (test_pipeline.TestPipeline.test_reasons_reconcile) ... ok
+test_replay (test_pipeline.TestPipeline.test_replay) ... ok
+test_source_manifest (test_pipeline.TestPipeline.test_source_manifest) ... ok
+test_unique_fact (test_pipeline.TestPipeline.test_unique_fact) ... ok
+test_validated_log (test_pipeline.TestPipeline.test_validated_log) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 3.020s
+
+OK

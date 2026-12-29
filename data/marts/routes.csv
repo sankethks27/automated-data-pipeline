@@ -1,0 +1,45 @@
+pickup_borough,dropoff_borough,accepted_trips,recorded_total_usd,avg_distance_miles
+Manhattan,Manhattan,88843,1754723.22,2.151
+Queens,Queens,36608,752561.74,2.591
+Brooklyn,Brooklyn,16548,353718.09,2.373
+Brooklyn,Manhattan,3427,146010.47,6.055
+Manhattan,Bronx,2837,70661.80,4.055
+Manhattan,Queens,2355,135185.93,9.462
+Queens,Manhattan,2170,99094.20,6.852
+Queens,Brooklyn,1115,45870.40,7.399
+Bronx,Bronx,1095,19454.97,2.454
+Brooklyn,Queens,1061,57706.13,10.456
+Manhattan,Brooklyn,488,33135.13,12.429
+Bronx,Manhattan,459,14038.37,5.147
+Queens,N/A,272,24085.49,15.656
+Queens,Unknown,168,5518.95,3.149
+Manhattan,N/A,127,10626.66,15.658
+Unknown,Unknown,104,2577.91,1.905
+Queens,Bronx,101,5787.44,10.643
+Manhattan,Unknown,100,2332.59,2.585
+Brooklyn,Unknown,82,2687.45,1.622
+Brooklyn,N/A,67,6887.48,20.709
+Brooklyn,Bronx,43,3455.56,18.498
+Bronx,Queens,41,2360.81,12.015
+Manhattan,EWR,36,5009.66,25.502
+Bronx,Brooklyn,35,2816.27,18.9
+Brooklyn,EWR,29,3516.17,16.814
+Unknown,Queens,28,599.02,2.993
+N/A,Queens,27,1620.60,10.897
+Unknown,Manhattan,18,363.09,2.528
+Bronx,Unknown,17,328.60,0.461
+Bronx,N/A,15,758.33,11.604
+Brooklyn,Staten Island,11,902.01,15.331
+N/A,Manhattan,10,652.94,13.556
+N/A,Brooklyn,8,573.33,15.271
+N/A,N/A,8,300.80,3.366
+Manhattan,Staten Island,5,605.33,25.766
+Queens,EWR,4,674.54,28.882
+Queens,Staten Island,4,447.53,26.125
+N/A,Bronx,3,108.16,7.05
+Staten Island,Brooklyn,3,147.10,12.013
+Staten Island,Staten Island,3,93.90,5.04
+Unknown,Brooklyn,3,50.50,1.033
+N/A,EWR,2,256.35,14.35
+Staten Island,Manhattan,1,114.17,21.27
+Unknown,Bronx,1,4.50,0.2

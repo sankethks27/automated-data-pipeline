@@ -1,0 +1,1 @@
+{'raw_rows': 167585, 'accepted_rows': 158382, 'quarantined_rows': 9203, 'rejection_pct': 5.491541605752305, 'recorded_total_usd': 3568423.69, 'quality_checks_passed': 30, 'dag_runs_successful': 4, 'task_instances_successful': 28, 'automated_tests_passed': 20}
