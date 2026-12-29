@@ -4,6 +4,11 @@
 
 <img width="1412" height="1618" alt="image" src="https://github.com/user-attachments/assets/c2cf6e0e-ac5a-4e3b-8c4c-760b8ec1eaff" />
 
+## Project Results
+
+### Apache Airflow DAG
+
+![Airflow DAG](screenshots/airflow_dag.png)
 
 **Build a reliable monthly transportation analytics warehouse rather than a one-time data-cleaning notebook.**
 
