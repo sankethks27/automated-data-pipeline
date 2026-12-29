@@ -8,7 +8,7 @@
 
 ### Apache Airflow DAG
 
-![Airflow DAG](screenshots/airflow_dag.png)
+![Airflow DAG](reports/figures/10_automated_data_pipeline_overview.png)
 
 **Build a reliable monthly transportation analytics warehouse rather than a one-time data-cleaning notebook.**
 
