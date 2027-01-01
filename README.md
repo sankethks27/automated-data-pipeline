@@ -10,6 +10,12 @@
 
 ![Airflow DAG](reports/figures/10_automated_data_pipeline_overview.png)
 
+## Live Dashboard
+
+[Launch Automated Data Pipeline Dashboard](https://sanketh-automated-data-pipeline.streamlit.app/)
+
+Built with Python, Streamlit, DuckDB, SQL and Apache Airflow.
+
 **Build a reliable monthly transportation analytics warehouse rather than a one-time data-cleaning notebook.**
 
 ## Business problem
